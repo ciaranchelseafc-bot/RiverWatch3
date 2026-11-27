@@ -1,0 +1,252 @@
+[
+  {
+    "town": "Clonmel",
+    "county": "Tipperary",
+    "river": "Suir",
+    "lat": 52.3533,
+    "lon": -7.7131,
+    "fips": [
+      "EI26"
+    ],
+    "grid_lat": 52.375,
+    "grid_lon": -7.724991,
+    "period": "2016-01-01 to 2025-12-31",
+    "median_m3s": 21.65,
+    "p95_m3s": 66.3,
+    "p99_m3s": 107.88,
+    "max_m3s": 237.23,
+    "winter_events_2016_25": 11,
+    "first_4_winters_events": 2,
+    "last_4_winters_events": 6,
+    "events_by_winter": {
+      "2016/17": 0,
+      "2017/18": 0,
+      "2018/19": 0,
+      "2019/20": 2,
+      "2020/21": 3,
+      "2021/22": 2,
+      "2022/23": 1,
+      "2023/24": 2,
+      "2024/25": 1
+    }
+  },
+  {
+    "town": "Fermoy",
+    "county": "Cork",
+    "river": "Blackwater",
+    "lat": 52.142,
+    "lon": -8.325,
+    "fips": [
+      "EI04"
+    ],
+    "grid_lat": 52.125,
+    "grid_lon": -8.324997,
+    "period": "2016-01-01 to 2025-12-31",
+    "median_m3s": 18.68,
+    "p95_m3s": 58.84,
+    "p99_m3s": 95.16,
+    "max_m3s": 228.09,
+    "winter_events_2016_25": 10,
+    "first_4_winters_events": 1,
+    "last_4_winters_events": 6,
+    "events_by_winter": {
+      "2016/17": 0,
+      "2017/18": 0,
+      "2018/19": 0,
+      "2019/20": 1,
+      "2020/21": 3,
+      "2021/22": 0,
+      "2022/23": 1,
+      "2023/24": 2,
+      "2024/25": 3
+    }
+  },
+  {
+    "town": "Mallow",
+    "county": "Cork",
+    "river": "Blackwater",
+    "lat": 52.1316,
+    "lon": -8.6344,
+    "fips": [
+      "EI04"
+    ],
+    "grid_lat": 52.125,
+    "grid_lon": -8.624985,
+    "period": "2016-01-01 to 2025-12-31",
+    "median_m3s": 13.96,
+    "p95_m3s": 44.6,
+    "p99_m3s": 71.33,
+    "max_m3s": 207.45,
+    "winter_events_2016_25": 13,
+    "first_4_winters_events": 2,
+    "last_4_winters_events": 8,
+    "events_by_winter": {
+      "2016/17": 1,
+      "2017/18": 0,
+      "2018/19": 0,
+      "2019/20": 1,
+      "2020/21": 3,
+      "2021/22": 1,
+      "2022/23": 1,
+      "2023/24": 3,
+      "2024/25": 3
+    }
+  },
+  {
+    "town": "Bandon",
+    "county": "Cork",
+    "river": "Bandon",
+    "lat": 51.75,
+    "lon": -8.7333,
+    "fips": [
+      "EI04"
+    ],
+    "grid_lat": 51.775,
+    "grid_lon": -8.724991,
+    "period": "2016-01-01 to 2025-12-31",
+    "median_m3s": 5.5,
+    "p95_m3s": 22.01,
+    "p99_m3s": 38.7,
+    "max_m3s": 99.69,
+    "winter_events_2016_25": 11,
+    "first_4_winters_events": 1,
+    "last_4_winters_events": 8,
+    "events_by_winter": {
+      "2016/17": 0,
+      "2017/18": 0,
+      "2018/19": 0,
+      "2019/20": 1,
+      "2020/21": 2,
+      "2021/22": 0,
+      "2022/23": 0,
+      "2023/24": 3,
+      "2024/25": 5
+    }
+  },
+  {
+    "town": "Enniscorthy",
+    "county": "Wexford",
+    "river": "Slaney",
+    "lat": 52.5012,
+    "lon": -6.567,
+    "fips": [
+      "EI30"
+    ],
+    "grid_lat": 52.525,
+    "grid_lon": -6.574997,
+    "period": "2016-01-01 to 2025-12-31",
+    "median_m3s": 10.67,
+    "p95_m3s": 29.86,
+    "p99_m3s": 52.39,
+    "max_m3s": 124.03,
+    "winter_events_2016_25": 7,
+    "first_4_winters_events": 2,
+    "last_4_winters_events": 4,
+    "events_by_winter": {
+      "2016/17": 0,
+      "2017/18": 1,
+      "2018/19": 0,
+      "2019/20": 1,
+      "2020/21": 1,
+      "2021/22": 0,
+      "2022/23": 0,
+      "2023/24": 2,
+      "2024/25": 2
+    }
+  },
+  {
+    "town": "Ennis",
+    "county": "Clare",
+    "river": "Fergus",
+    "lat": 52.8333,
+    "lon": -8.9667,
+    "fips": [
+      "EI03"
+    ],
+    "grid_lat": 52.825005,
+    "grid_lon": -8.974991,
+    "period": "2016-01-01 to 2025-12-31",
+    "median_m3s": 2.61,
+    "p95_m3s": 5.76,
+    "p99_m3s": 7.17,
+    "max_m3s": 9.91,
+    "winter_events_2016_25": 6,
+    "first_4_winters_events": 3,
+    "last_4_winters_events": 2,
+    "events_by_winter": {
+      "2016/17": 0,
+      "2017/18": 0,
+      "2018/19": 1,
+      "2019/20": 2,
+      "2020/21": 1,
+      "2021/22": 0,
+      "2022/23": 1,
+      "2023/24": 1,
+      "2024/25": 0
+    }
+  },
+  {
+    "town": "Athlone",
+    "county": "Westmeath",
+    "river": "Shannon",
+    "lat": 53.415,
+    "lon": -7.955,
+    "fips": [
+      "EI29",
+      "EI24"
+    ],
+    "grid_lat": 53.425003,
+    "grid_lon": -7.974991,
+    "period": "2016-01-01 to 2025-12-31",
+    "median_m3s": 67.08,
+    "p95_m3s": 142.35,
+    "p99_m3s": 186.71,
+    "max_m3s": 254.27,
+    "winter_events_2016_25": 1,
+    "first_4_winters_events": 1,
+    "last_4_winters_events": 0,
+    "events_by_winter": {
+      "2016/17": 0,
+      "2017/18": 0,
+      "2018/19": 0,
+      "2019/20": 1,
+      "2020/21": 0,
+      "2021/22": 0,
+      "2022/23": 0,
+      "2023/24": 0,
+      "2024/25": 0
+    }
+  },
+  {
+    "town": "Carrick-on-Shannon",
+    "county": "Leitrim",
+    "river": "Shannon",
+    "lat": 53.9436,
+    "lon": -8.0954,
+    "fips": [
+      "EI14",
+      "EI24"
+    ],
+    "grid_lat": 53.925003,
+    "grid_lon": -8.074997,
+    "period": "2016-01-01 to 2025-12-31",
+    "median_m3s": 21.86,
+    "p95_m3s": 62.24,
+    "p99_m3s": 88.84,
+    "max_m3s": 133.59,
+    "winter_events_2016_25": 12,
+    "first_4_winters_events": 4,
+    "last_4_winters_events": 3,
+    "events_by_winter": {
+      "2016/17": 0,
+      "2017/18": 1,
+      "2018/19": 1,
+      "2019/20": 2,
+      "2020/21": 5,
+      "2021/22": 1,
+      "2022/23": 1,
+      "2023/24": 0,
+      "2024/25": 1
+    }
+  }
+]
